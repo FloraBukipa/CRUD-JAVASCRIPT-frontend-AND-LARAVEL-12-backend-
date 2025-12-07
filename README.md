@@ -2,8 +2,11 @@
 Using JavaScript as a frontend for a Laravel 12 CRUD (Create, Read, Update, Delete) backend 
 #Building a CRUD (Create, Read, Update, Delete) application using Laravel 12 on the backend and JavaScript for the frontend typically involves the following steps:
 #	Set up Laravel 12 Backend:
-#	Create a new Laravel 12 project.
+
+Create a new Laravel 12 project.
+
 composer create-project laravel/laravel your-project-name
+
 #Configure your database connection in .env file (e.g., MySQL).
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
